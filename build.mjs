@@ -73,9 +73,21 @@ const CERTS = [["정보처리기사", "2026.06"]]
 const papersH = PAPERS.length * 122, certsH = (l) => 44 + l.length * 30
 const papers = (w, h) => ({ w, h, f: (c) => svg(w, h, PAPERS.map((r) => `${r[1]} ${r[2]}: ${r[3].join(" ")}, ${r[4]}`).join(". "), PAPERS.map(([k, n, d, l, s], q) => { const y = q * 122; return `<path d="M0 ${y + 0.5}H${w}" stroke="${c.line}"/><g transform="translate(4 ${y + 24}) scale(.92)">${ICON[k](c)}</g>` + t(92, y + 34, n, 13.5, c.acc, 'font-weight="700"') + t(w - 2, y + 34, d, 12.5, c.mute, 'text-anchor="end"') + l.map((a, z) => t(92, y + 58 + z * 22, a, 15.5, c.fg, 'font-weight="700"')).join("") + t(92, y + 58 + l.length * 22, s, 13, c.mute) }).join("")) })
 const certs = (w, h, list) => ({ w, h, f: (c) => svg(w, h, "자격증. " + list.map((r) => r.join(" ")).join(", "), `<path d="M0 .5H${w}" stroke="${c.line}"/><g transform="translate(8 24) scale(.92)">${ICON.cert(c)}</g>` + t(92, 34, "자격증", 13.5, c.acc, 'font-weight="700"') + list.map(([n, d], q) => { const y = q * 30 + 22; return t(92, y + 38, n, 15.5, c.fg, 'font-weight="700"') + t(w - 2, y + 38, d, 12.5, c.mute, 'text-anchor="end"') }).join("")) })
+const intro4L = { w: 620, h: 200, f: (c) => svg(620, 200, "박민지. AI 에이전트, 백엔드, 인프라", graph(c, 344, 10, 270, 180, 20, 77) + t(0, 50, "AI 에이전트 · 백엔드 · 인프라", 15, c.acc, 'font-weight="600"') + t(1, 106, "박민지", 50, c.fg, 'font-weight="800" letter-spacing="-2"') + t(0, 146, "LLM 에이전트와 문서 검색 파이프라인을 만들고", 15, c.dim) + t(0, 169, "데이터 적재와 운영까지 함께 다룹니다.", 15, c.dim)) }
+
+// PC에서는 정해진 크기로 두 단. 그림 오른쪽에 6px를 비워 단 사이를 벌린다
+const pad = (a) => ({ w: a.w + 6, h: a.h, f: (c) => a.f(c).replace(`viewBox="0 0 ${a.w} ${a.h}" width="${a.w}"`, `viewBox="0 0 ${a.w + 6} ${a.h}" width="${a.w + 6}"`) })
+// 그보다 좁은 화면에서는 한 단. 원래 크기를 크게 적어 두면 GitHub가 화면 폭에 맞춰 줄이므로 항상 폭을 채운다
+const fill = (a) => ({ ...a, f: (c) => a.f(c).replace(`width="${a.w}" height="${a.h}"`, `width="2000" height="${Math.round((2000 * a.h) / a.w)}"`) })
 const HR = Math.max(papersH, certsH(CERTS))
-const A = { intro: intro4, introM: intro4M, skills: skills(840, 5), skillsM: skills(360, 2), papers: papers(410, HR), papersM: papers(360, papersH), certs: certs(410, HR, CERTS), certsM: certs(360, certsH(CERTS) + 26, CERTS) }
-ROW.forEach(([k, d]) => ((A["row-" + k] = cell(410, k, d)), (A["rowM-" + k] = cell(360, k, d))))
+const A = { intro: intro4, skills: skills(840, 5), papers: pad(papers(410, HR)), certs: pad(certs(410, HR, CERTS)) }
+ROW.forEach(([k, d]) => (A["row-" + k] = pad(cell(410, k, d))))
+// s: 일반 휴대폰, m: 폴드 바깥 화면처럼 넓은 휴대폰, l: 폴드 안쪽 화면과 태블릿
+for (const [z, w, intro, cols] of [["s", 360, intro4M, 2], ["m", 460, intro4M, 3], ["l", 620, intro4L, 5]]) {
+  const B = { intro, skills: skills(w, cols), papers: papers(w, papersH), certs: certs(w, certsH(CERTS) + 26, CERTS) }
+  ROW.forEach(([k, d]) => (B["row-" + k] = cell(w, k, d)))
+  for (const k in B) A[`${k}-${z}`] = fill(B[k])
+}
 
 const dir = new URL("assets/", import.meta.url)
 mkdirSync(dir, { recursive: true })
