@@ -30,29 +30,29 @@ function graph(c, x0, y0, w, h, n, seed, hub = true) {
 const box = (c, x, y, w, h, hot) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${hot ? c.acc : c.panel2}" stroke="${hot ? c.acc : c.mute}"/>`
 const ln = (c, d) => `<path d="${d}" stroke="${c.mute}" fill="none"/>`
 const art = {
-  aiops: (c) => ln(c, "M28 28H48M48 9V47M48 9H66M48 28H66M48 47H66") + box(c, 4, 16, 24, 24, 1) + box(c, 66, 2, 26, 14) + box(c, 66, 21, 26, 14) + box(c, 66, 40, 26, 14),
-  rag: (c) => box(c, 4, 4, 34, 48) + ln(c, "M10 14H32M10 22H32M10 30H26M10 38H32M38 28H58") + `<circle cx="66" cy="28" r="7" fill="${c.acc}"/>` + ln(c, "M71 23L84 12M71 33L84 44M73 28H88") + [[86, 10], [90, 28], [86, 46]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="${c.star}"/>`).join(""),
-  sim: (c) => `<path d="M2 30L10 18 18 38 26 12 34 34 42 28" stroke="${c.acc}" stroke-width="2" fill="none" stroke-linejoin="round"/>` + ln(c, "M44 28H58") + [4, 22, 40].map((y) => box(c, 60, y, 32, 13)).join(""),
   kick: (c) => `<rect x="4" y="4" width="88" height="48" rx="3" fill="${c.panel2}" stroke="${c.mute}"/>` + ln(c, "M48 4V52M4 18H16V38H4M92 18H80V38H92") + `<circle cx="48" cy="28" r="9" fill="none" stroke="${c.mute}"/><circle cx="48" cy="28" r="4" fill="${c.acc}"/>`,
   ainfo: (c) => `<rect x="4" y="4" width="54" height="22" rx="4" fill="${c.panel2}" stroke="${c.mute}"/><rect x="34" y="32" width="58" height="20" rx="4" fill="${c.acc}"/>` + ln(c, "M12 12H48M12 18H38"),
+  news: (c) => `<rect x="4" y="4" width="60" height="48" rx="3" fill="${c.panel2}" stroke="${c.mute}"/><rect x="11" y="11" width="18" height="14" fill="${c.acc}"/>` + ln(c, "M36 13H57M36 22H57M11 33H57M11 42H45M68 28H90M83 21L90 28 83 35"),
+  pay: (c) => ln(c, "M26 28H38M58 28H70M48 18V10M48 38V46") + box(c, 4, 19, 22, 18) + box(c, 38, 18, 20, 20, 1) + box(c, 70, 19, 22, 18) + box(c, 38, 1, 20, 9) + box(c, 38, 46, 20, 9),
+  movie: (c) => `<rect x="10" y="4" width="76" height="48" rx="3" fill="${c.panel2}" stroke="${c.mute}"/>` + ln(c, "M22 4V52M74 4V52M10 16H22M10 28H22M10 40H22M74 16H86M74 28H86M74 40H86") + `<path d="M42 19L57 28 42 37Z" fill="${c.acc}"/>`,
   intv: (c) => `<rect x="4" y="6" width="88" height="44" rx="3" fill="${c.panel2}" stroke="${c.mute}"/>` + ln(c, "M12 18H60M12 26H50") + `<path d="M12 38l6 5 12-11" stroke="${c.acc}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
 }
 
 const PJ = [
-  { k: "aiops", n: "AIOps 에이전트", when: "2026.03 – 2026.11", s: ["LangGraph", "FastAPI", "MCP"] },
-  { k: "rag", n: "문서 RAG 플랫폼", when: "2026.11 – 진행 중", s: ["FastAPI", "LightRAG", "pgvector"] },
-  { k: "sim", n: "시뮬레이터 파이프라인", when: "2026.07 – 2026.09", s: ["Kafka", "HDFS", "Hive"] },
+  { k: "news", n: "AI 뉴스 봇", when: "2026.06", s: ["Python", "OpenAI API", "Slack"] },
+  { k: "pay", n: "PayStream", when: "2025.09 – 2026.04", s: ["Spring Cloud", "Kafka", "Redis"] },
   { k: "kick", n: "Kickytime", when: "2025.08", s: ["Spring Boot", "AWS ECS"] },
   { k: "ainfo", n: "AInfo", when: "2025.02 – 2025.03", s: ["Django", "Celery", "CrewAI"] },
   { k: "intv", n: "면접 챗봇", when: "2025.02", s: ["LangChain", "PostgreSQL"] },
+  { k: "movie", n: "MovieMoa", when: "2023.10 – 2023.11", s: ["Spring Boot", "MyBatis", "Thymeleaf"] },
 ]
 const STACK = [["언어", ["Python", "Java"]], ["AI", ["LangGraph", "LangChain", "LightRAG", "Ragas", "LangSmith", "Phoenix"]], ["백엔드", ["FastAPI", "MCP", "Django", "Spring Boot", "Kafka"]], ["데이터", ["PostgreSQL", "pgvector", "OpenSearch", "Redis", "HDFS", "Hive"]], ["인프라", ["Docker", "AWS", "GitHub Actions", "Nginx"]]]
 
 const clear = (c) => ({ ...c, panel2: "none" })
 const intro4 = { w: 840, h: 200, f: (c) => svg(840, 200, "박민지. AI 에이전트, 백엔드, 인프라", graph(c, 440, 10, 390, 180, 26, 77) + t(0, 50, "AI 에이전트 · 백엔드 · 인프라", 15, c.acc, 'font-weight="600"') + t(1, 106, "박민지", 50, c.fg, 'font-weight="800" letter-spacing="-2"') + t(0, 146, "LLM 에이전트와 문서 검색 파이프라인을 만들고", 15, c.dim) + t(0, 169, "데이터 적재와 운영까지 함께 다룹니다.", 15, c.dim)) }
 const intro4M = { w: 400, h: 300, f: (c) => svg(400, 300, "박민지. AI 에이전트, 백엔드, 인프라", graph(c, 6, 10, 388, 108, 16, 41) + t(0, 164, "AI 에이전트 · 백엔드 · 인프라", 17, c.acc, 'font-weight="600"') + t(1, 216, "박민지", 50, c.fg, 'font-weight="800" letter-spacing="-2"') + t(0, 256, "LLM 에이전트와 문서 검색 파이프라인을", 17, c.dim) + t(0, 281, "만들고 데이터 적재와 운영까지 다룹니다.", 17, c.dim)) }
-// 진행 중인 것 먼저, 그다음 시작한 때가 최근인 순
-const ROW = [["rag", "문서 파싱부터 검색, 평가까지"], ["sim", "구성이 바뀌는 시계열을 검증해 적재"], ["aiops", "말로 묻고, 승인한 조치만 실행"], ["kick", "풋살 매칭. 팀장, AWS 인프라와 CI/CD"], ["ainfo", "공공서비스 추천 챗봇. 배포, 에이전트"], ["intv", "기술 면접 연습 챗봇. DB 설계"]]
+// 공개 저장소가 있는 것만 넣는다. 시작한 때가 최근인 순이고, 누르면 저장소로 간다
+const ROW = [["news", "AI·개발 뉴스를 요약해 Slack으로 전송"], ["pay", "팀으로 만든 주문·재고·결제 MSA"], ["kick", "풋살 매칭. 팀장, AWS 인프라와 CI/CD"], ["ainfo", "공공서비스 추천 챗봇. 배포, 에이전트"], ["intv", "기술 면접 연습 챗봇. DB 설계"], ["movie", "팀으로 만든 영화 감상평 커뮤니티"]]
 const span = (s) => s.replace(/^(\d{4})\.(\d\d) – \1\./, "$1.$2 – ")
 const cell = (w, k, d) => { const p = PJ.find((x) => x.k === k); return { w, h: 100, f: (c) => svg(w, 100, `${p.n}, ${p.when}. ${d}. ${p.s.join(", ")}`, `<path d="M0 .5H${w}" stroke="${c.line}"/><g transform="translate(0 26) scale(.78)">${art[k](clear(c))}</g>` + t(92, 34, p.n, 17, c.fg, 'font-weight="700"') + (p.when.endsWith("진행 중") ? `<circle class="tw" cx="${w - 54}" cy="29.5" r="4" fill="${c.acc}"/>` + t(w - 2, 34, "진행 중", 12.5, c.acc, 'text-anchor="end" font-weight="700"') + t(w - 2, 58, p.when.split(" – ")[0] + " –", 12, c.mute, 'text-anchor="end"') : t(w - 2, 34, span(p.when), 12, c.mute, 'text-anchor="end"')) + t(92, 58, d, 14, c.dim) + t(92, 80, p.s.join(" · "), 12.5, c.mute)) } }
 // 기술: 분야마다 굵은 윗줄이 있는 세로 칸. 휴대폰은 두 칸씩
