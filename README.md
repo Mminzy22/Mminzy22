@@ -1,84 +1,90 @@
-<div align="center">
-  <a href="https://github.com/Mminzy22">
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:8fe9ff,100:3898ff&height=160&text=Minji%E2%80%99s%20GitHub%20%E2%80%94%20Backend%20%C2%B7%20DevOps%2FInfra%20%C2%B7%20AI&animation=fadeIn&fontColor=ffffff&fontSize=30&fontAlignY=32&v=2"
-      alt="Minji’s GitHub — Backend · DevOps/Infra · AI"
-      width="100%"
-    />
-  </a>
-</div>
+<p>
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/introM-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/introM-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/intro-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/intro-light.svg" width="840" alt="박민지. AI 에이전트, 백엔드, 인프라">
+</picture>
+</p>
 
----
+[**포트폴리오**](https://portfolio-site-eight-zeta.vercel.app) &nbsp;·&nbsp; [블로그](https://mminzy22.github.io) &nbsp;·&nbsp; [이메일](mailto:minji.dev22@gmail.com)
 
-## 🛠️ 현재 작업 중인 내용  
-- 🔭 **진행 중인 프로젝트**:  
-  - [**PayStream**](https://github.com/Mminzy22/PayStream) : Kafka와 Spring Cloud로 구현한 이벤트 주도형 결제 시스템
-  - [**coding-test-practice**](https://github.com/Mminzy22/coding-test-practice) : 다양한 알고리즘 문제 풀이 기록
+### 프로젝트
 
-- 🌱 **현재 배우는 기술**:
-  - **AWS 배포, Teraform, Jenkins, GitHub Actions 등 도구 기반 CI/CD, Docker, Kubernetes**  
-  - **LangChain, Langraph, CrewAI, RAG, ChromaDB, PGVector** 기반 AI 챗봇 개발
-  - **Java, Spring Boot, PostgreSQL**을 활용한 웹 서비스 개발  
-  - **Python, Django, DRF, PostgreSQL**을 활용한 웹 서비스 개발  
+<p>
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects/document-rag-platform"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-rag-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-rag-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-rag-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-rag-light.svg" width="410" alt="문서 RAG 플랫폼, 진행 중">
+</picture></a> &nbsp;
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects/simulator-pipeline"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-sim-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-sim-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-sim-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-sim-light.svg" width="410" alt="시뮬레이터 파이프라인">
+</picture></a> &nbsp;
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects/aiops-agent"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-aiops-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-aiops-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-aiops-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-aiops-light.svg" width="410" alt="AIOps 에이전트">
+</picture></a> &nbsp;
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects/kickytime"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-kick-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-kick-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-kick-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-kick-light.svg" width="410" alt="Kickytime">
+</picture></a> &nbsp;
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects/ainfo"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-ainfo-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-ainfo-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-ainfo-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-ainfo-light.svg" width="410" alt="AInfo">
+</picture></a> &nbsp;
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects/technical-interview"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-intv-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/rowM-intv-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-intv-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/row-intv-light.svg" width="410" alt="면접 챗봇">
+</picture></a>
+</p>
 
----
+### 기술
 
-## 📂 주요 프로젝트  
-### 🔑 핵심 레포지토리  
-- ⚽ [**Kickytime-Backend**](https://github.com/next-engineer/next-kickytime-server)  
-  → 풋살 매칭 서비스 백엔드 (Spring Boot, AWS 배포)
-- 🏗️ [**클라우드 운영 과제**](https://github.com/Mminzy22/cloud-ops-practice)  
-  → 클라우드 운영자 과정에서 진행한 실습 과제
-- 🏆 [**AInfo-Backend**](https://github.com/Mminzy22/AInfo-Backend)  
-  → 개인 맞춤형 공공서비스 추천 AI 챗봇 (**Django, DRF, PostgreSQL, Redis, WebSocket**)
-- 🤖 [**DevPilot-Backend**](https://github.com/Mminzy22/DevPilot-Backend)  
-  → 개발자 모의 기술 면접 AI 챗봇 (**LangChain, RAG, Pinecone**)
-- 🧑‍💻 [**알고리즘 문제 풀이**](https://github.com/Mminzy22/coding-test-practice)  
-  → 다양한 알고리즘 문제 풀이 기록
-- 🏗️ [**부트캠프 과제**](https://github.com/Mminzy22/learning-python)  
-  → AI 웹 서비스 개발 과정에서 진행한 실습 과제
-- 🏗️ [**부트캠프 LLM-RAG 과제**](https://github.com/Mminzy22/LLM-RAG-Practice)  
-  → AI 웹 서비스 개발 과정에서 진행한 실습 과제
-- 📽️ [**moviemoa**](https://github.com/Mminzy22/moviemoa)  
-  → Spring Boot 기반 영화 리뷰 커뮤니티 웹 개발
+<p>
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/skillsM-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/skillsM-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/skills-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/skills-light.svg" width="840" alt="언어: Python, Java. AI: LangGraph, LangChain, LightRAG, Ragas, LangSmith, Phoenix. 백엔드: FastAPI, MCP, Django, Spring Boot, Kafka. 데이터: PostgreSQL, pgvector, OpenSearch, Redis, HDFS, Hive. 인프라: Docker, AWS, GitHub Actions, Nginx">
+</picture>
+</p>
 
----
+### 논문·발표와 자격증
 
-## 🌟 블로그 & 포트폴리오 URL  
+<p>
+<a href="https://portfolio-site-eight-zeta.vercel.app/projects#publications"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/papersM-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/papersM-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/papers-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/papers-light.svg" width="410" alt="논문: 원전 사건보고의 원인 자동분류와 유사사건 검색. 포스터: 시뮬레이터 시계열의 Long/Wide 스키마 안정성">
+</picture></a> &nbsp;
+<a href="https://portfolio-site-eight-zeta.vercel.app/#about"><picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/certsM-dark.svg">
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/certsM-light.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/certs-dark.svg">
+<img src="https://raw.githubusercontent.com/Mminzy22/Mminzy22/main/assets/certs-light.svg" width="410" alt="자격증: 정보처리기사, 2026.06">
+</picture></a>
+</p>
 
-- **블로그 URL**: [https://Mminzy22.github.io](https://Mminzy22.github.io)
-- **포트폴리오 URL**: [https://portfolio-site-eight-zeta.vercel.app](https://portfolio-site-eight-zeta.vercel.app/)
+### 공부 기록
 
----
+[알고리즘 문제 풀이](https://github.com/Mminzy22/coding-test-practice), [클라우드 운영 실습](https://github.com/Mminzy22/cloud-ops-practice), [LLM·RAG 실습](https://github.com/Mminzy22/LLM-RAG-Practice), [Python 실습](https://github.com/Mminzy22/learning-python)
 
-## 🏆 성과  
-- 🌟 **100개 이상의 알고리즘 문제 풀이**
-- 🏅 **7주 클라우드 운영자 교육 과정 수료**
-- 🏅 **4개월 AI 웹 서비스 개발 부트캠프 수료**  
-- 🏅 **6개월 Spring 기반 웹서비스(AWS) 개발 과정 수료**  
-- 📈 **다양한 프로젝트 제작 및 배포 경험**  
+<br>
 
----
-
-## 🌍 Let's Connect  
-- 📫 **이메일**: minji.dev22@gmail.com
-
----
-
-<div style="display: flex;">
-  <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=Mminzy22&utm_content=farm" style="flex: 1;">
-    <img
-      src="https://render.gitanimals.org/farms/Mminzy22?cache_bust=1"
-      style="width: 49%; height: auto;"
-      alt="farm"
-    />
-  </a>
-
-  <a href="https://www.gitanimals.org/" style="flex: 1;">
-    <img
-      src="https://render.gitanimals.org/guilds/740958664789626902/draw?cache_bust=1"
-      style="width: 49%; height: auto;"
-      alt="gitanimals"
-    />
-  </a>
-</div>
+<p>
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=Mminzy22&utm_content=farm"><img src="https://render.gitanimals.org/farms/Mminzy22?cache_bust=1" width="49%" alt="GitAnimals 농장"></a>
+<a href="https://www.gitanimals.org/"><img src="https://render.gitanimals.org/guilds/740958664789626902/draw?cache_bust=1" width="49%" alt="GitAnimals 길드"></a>
+</p>
